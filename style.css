@@ -63,24 +63,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   letter-spacing: -0.02em;
 }
 
-/* Portrait: replace the monogram with <img class="portrait" src="images/portrait.jpg" alt="..."> */
+/* Portrait */
 .portrait {
   flex: none;
   width: 176px;
   height: 176px;
   border-radius: 50%;
   object-fit: cover;
-}
-
-.monogram {
-  display: grid;
-  place-items: center;
-  background: var(--chip-bg);
-  color: var(--muted);
-  font-size: 3.2rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  user-select: none;
 }
 
 .links {
@@ -226,7 +215,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   .page { padding: 40px 20px; }
   .intro { flex-direction: column-reverse; align-items: flex-start; gap: 22px; }
   .portrait { width: 112px; height: 112px; }
-  .monogram { font-size: 2.1rem; }
   .intro h1 { font-size: 1.75rem; }
   .page > section { margin-top: 42px; }
   .timeline li { grid-template-columns: 4.9rem 1fr; column-gap: 12px; }
