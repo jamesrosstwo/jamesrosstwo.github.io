@@ -200,14 +200,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .note { color: var(--muted); font-size: 0.82rem; }
 
-.site-footer {
-  margin-top: 64px;
-  padding-top: 18px;
-  border-top: 1px solid var(--rule);
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-
 /* ---------- Small screens ---------- */
 
 @media (max-width: 640px) {
